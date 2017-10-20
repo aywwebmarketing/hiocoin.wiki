@@ -1,0 +1,3 @@
+The vision:
+It is a free currency easy to access and use, it is very practical for the purpose of expanding the world economy and helping people in need who often lose their jobs and their countries are in economic collapse. This will not remove this factor but lessen the side effects.
+All people will be able to mine but it will be interfered by the computer's capacity, affiliations of people, and time of use. It will be so that it will give profits to all but powerful mutual machines will not make a stark difference.
