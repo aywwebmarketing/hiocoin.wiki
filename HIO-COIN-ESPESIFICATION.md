@@ -8,7 +8,7 @@ Specifications:
 * Calculation based mining or drifting:
 (VT =%). (/ D) = ((tm) + (td))
 More specifications in the table.
-V
+
 The decentralized currency of the future!
 "Free for all, similar to the POS scheme, and with the similar security and encryption of BITcoin!"
 Initial value HIO = 0.00001 BTC
